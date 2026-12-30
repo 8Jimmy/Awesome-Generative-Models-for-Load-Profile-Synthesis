@@ -26,8 +26,6 @@ We organize key papers on generative models for load profile synthesis from two 
 
 ## Application-Oriented
 
-Each entry identifies the model and the load profiles it generates. The forecasting section covers studies that use synthetic profiles to train a separate forecaster.
-
 ### Load Profile Analysis
 
 * <a name="paper-building-gan"></a>Generating realistic building electrical load profiles through the Generative Adversarial Network (GAN) [[link]][building-gan]
@@ -141,8 +139,6 @@ Each entry identifies the model and the load profiles it generates. The forecast
 
 ## Load-Oriented
 
-Select a title for the full citation and model. Smart meter studies are grouped by customer type where known. Studies of metered sites with unspecified customer types appear under [Building and Site Loads](#building-and-site-loads).
-
 ### Residential Loads
 
 * [Conditional Multivariate Elliptical Copulas to Model Residential Load Profiles From Smart Meter Data](#paper-copulas) (2021) [[link]][copulas] [[pdf]][copulas-pdf]
@@ -183,21 +179,18 @@ Select a title for the full citation and model. Smart meter studies are grouped 
 * [Generating Contextual Load Profiles Using a Conditional Variational Autoencoder](#paper-cvae) (2022) [[link]][cvae] [[pdf]][cvae-pdf]
 * [SmartMeterFM: Unifying Smart Meter Data Generative Tasks Using Flow Matching Models](#paper-smartmeterfm) (2026) [[link]][smartmeterfm] [[pdf]][smartmeterfm-pdf] [[code]][smartmeterfm-code]
 
-### Electric Vehicle Charging
+### Electric Vehicle Charging Loads
 
 * [EVGen: Adversarial Networks for Learning Electric Vehicle Charging Loads and Hidden Representations](#paper-evgen) (2021) [[link]][evgen] [[pdf]][evgen-pdf]
 * [DiffCharge: Generating EV Charging Scenarios via a Denoising Diffusion Model](#paper-diffcharge) (2024) [[link]][diffcharge] [[pdf]][diffcharge-pdf] [[code]][diffcharge-code]
 
-### Distribution Networks and Substations
+### Distribution Networks and Regional Loads
 
 * [MultiLoad-GAN: A GAN-Based Synthetic Load Group Generation Method Considering Spatial-Temporal Correlations](#paper-multiload) (2024) [[link]][multiload] [[pdf]][multiload-pdf] [[code]][multiload-code]
 * [Comparative assessment of generative models for transformer- and consumer-level load profiles generation](#paper-xia) (2024) [[link]][xia] [[code]][xia-code]
 * [EnergyDiff: Universal Time-Series Energy Data Generation Using Diffusion Models](#paper-energydiff) (2025) [[link]][energydiff] [[pdf]][energydiff-pdf] [[code]][energydiff-code]
 * [Coherent load profile synthesis with conditional diffusion for LV distribution network scenario generation](#paper-coherent) (2026) [[link]][coherent] [[pdf]][coherent-pdf] [[code]][coherent-code]
 * [Label-free conditional synthesis of load and renewable generation profiles via unsupervised latent disentanglement](#paper-labelfree) (2026) [[link]][labelfree]
-
-### Regional and System Loads
-
 * [Electricity load forecasting under extreme heat and cold waves](#paper-esdf) (2026) [[link]][esdf] [[pdf]][esdf-pdf] [[code]][esdf-code]
 
 ### Net Loads
