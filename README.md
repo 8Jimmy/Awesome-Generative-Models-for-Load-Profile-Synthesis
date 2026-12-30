@@ -1,6 +1,6 @@
 # Awesome Generative Models for Load Profile Synthesis
 
-Privacy concerns and the limited availability of historical observations under extreme conditions contribute to data scarcity in power systems. Generative models can help address this data scarcity by learning patterns in measured demand and sampling new load profiles.
+The extreme weather events that place the greatest stress on power systems are often underrepresented in historical load data. Privacy concerns further restrict access to detailed electricity consumption records. Generative models offer a promising solution to this data scarcity by learning patterns in measured demand and synthesizing new load profiles. For example, when historical observations of cold waves are scarce, generative models can synthesize realistic load profiles under such conditions to augment training datasets and improve downstream forecasting performance.
 
 We organize key papers on generative models for load profile synthesis by application, load type, and model family. We acknowledge that some relevant studies may have been overlooked and welcome suggestions for additions.
 
