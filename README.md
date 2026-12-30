@@ -142,6 +142,9 @@ We organize key papers on generative models for load profile synthesis by applic
 * <a name="paper-evaluation"></a>Defining 'Good': Evaluation Framework for Synthetic Smart Meter Data [[link]][evaluation] [[pdf]][evaluation-pdf]
     * S. Chai, G. Chadney, C. Avery, P. Grunewald, P. Van Hentenryck, P. L. Donti. arXiv, 2024.
     * `VAE and Gaussian mixture` Household demand for testing fidelity, utility and disclosure risk.
+* <a name="paper-privload"></a>PrivLoad: Privacy-Preserving Load Profiles Synthesis Based on Diffusion Models [[link]][privload]
+    * Q. Yuan, H. Wu, S. He, M. Sun. IEEE Transactions on Smart Grid, 2025.
+    * `Differentially private diffusion model` Smart meter load profiles for privacy-preserving load clustering and peak load estimation.
 
 ## Load-Oriented
 
@@ -183,7 +186,9 @@ We organize key papers on generative models for load profile synthesis by applic
 * [Performance comparison on improved data-driven building energy prediction under data shortage scenarios in four perspectives: Data generation, incremental learning, transfer learning, and physics-informed](#paper-shortage) (2024) [[link]][shortage]
 * [Flow matching for synthetic data generation of residential building load and flexible devices](#paper-building-fm) (2026) [[link]][building-fm]
 * [Generating Contextual Load Profiles Using a Conditional Variational Autoencoder](#paper-cvae) (2022) [[link]][cvae] [[pdf]][cvae-pdf]
+* [PrivLoad: Privacy-Preserving Load Profiles Synthesis Based on Diffusion Models](#paper-privload) (2025) [[link]][privload]
 * [SmartMeterFM: Unifying Smart Meter Data Generative Tasks Using Flow Matching Models](#paper-smartmeterfm) (2026) [[link]][smartmeterfm] [[pdf]][smartmeterfm-pdf] [[code]][smartmeterfm-code]
+
 
 ### Electric Vehicle Charging Loads
 
@@ -242,6 +247,7 @@ We organize key papers on generative models for load profile synthesis by applic
 * [SocioDiff: A Socio-Aware Diffusion Model for Residential Electricity Consumption Data Generation](#paper-sociodiff) (2025) [[link]][sociodiff] [[code]][sociodiff-code]
 * [EnergyDiff: Universal Time-Series Energy Data Generation Using Diffusion Models](#paper-energydiff) (2025) [[link]][energydiff] [[pdf]][energydiff-pdf] [[code]][energydiff-code]
 * [A diffusion model-based framework to enhance the robustness of non-intrusive load disaggregation](#paper-robust-nilm) (2025) [[link]][robust-nilm]
+* [PrivLoad: Privacy-Preserving Load Profiles Synthesis Based on Diffusion Models](#paper-privload) (2025) [[link]][privload]
 * [Electricity load forecasting under extreme heat and cold waves](#paper-esdf) (2026) [[link]][esdf] [[pdf]][esdf-pdf] [[code]][esdf-code]
 * [Temporally-Conditioned Diffusion Transformer for appliance-level load synthesis in Non-Intrusive Load Monitoring](#paper-tcdit) (2026) [[link]][tcdit]
 * [Coherent load profile synthesis with conditional diffusion for LV distribution network scenario generation](#paper-coherent) (2026) [[link]][coherent] [[pdf]][coherent-pdf] [[code]][coherent-code]
@@ -329,3 +335,4 @@ We organize key papers on generative models for load profile synthesis by applic
 [evaluation-pdf]: https://arxiv.org/pdf/2407.11785
 [turowski]: https://doi.org/10.1016/j.rser.2024.114842
 [zhang-review]: https://doi.org/10.1016/j.apenergy.2024.125059
+[privload]: https://doi.org/10.1109/TSG.2025.3608960
