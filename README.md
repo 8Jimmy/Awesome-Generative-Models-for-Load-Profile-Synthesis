@@ -1,8 +1,8 @@
 # Awesome Generative Models for Load Profile Synthesis
 
-Even years of electricity demand records may capture only a few [extreme heat or cold waves](#paper-esdf). At the household level, privacy concerns limit access to smart meter readings that reveal daily routines. Collecting [appliance-level measurements](#paper-stcvqvae) adds the cost of installing and maintaining extra meters.
+Privacy concerns and the limited availability of historical observations under extreme conditions contribute to data scarcity in power systems. Generative models can help address this data scarcity by learning patterns in measured demand and sampling new load profiles.
 
-Generative models can help address this data scarcity by learning patterns in measured demand and sampling new load profiles. Researchers can use synthetic heat-wave days to train forecasters or [simulate substation demand](#paper-coherent) to test voltage limits. Before sharing synthetic profiles, they also need to [assess privacy risks](#paper-evaluation) and check whether the data remain useful for the intended task.
+We organize key papers on generative models for load profile synthesis from two perspectives: applications and load types. We acknowledge that some relevant studies may have been overlooked and welcome suggestions for additions.
 
 ## Contents
 
