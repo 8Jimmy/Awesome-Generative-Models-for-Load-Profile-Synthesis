@@ -172,7 +172,7 @@ Select a title for the full citation and model. Smart meter studies are grouped 
 * [State-Transition-Constrained Generative Model for NILM Dataset Generation](#paper-stcvqvae) (2026) [[link]][stcvqvae]
 * [Temporally-Conditioned Diffusion Transformer for appliance-level load synthesis in Non-Intrusive Load Monitoring](#paper-tcdit) (2026) [[link]][tcdit]
 
-### Building and Site Loads
+### Building Loads
 
 * [Generating realistic building electrical load profiles through the Generative Adversarial Network (GAN)](#paper-building-gan) (2020) [[link]][building-gan]
 * [Boost short-term load forecasts with synthetic data from transferred latent space information](#paper-lsfe) (2022) [[link]][lsfe] [[pdf]][lsfe-pdf]
@@ -180,9 +180,6 @@ Select a title for the full citation and model. Smart meter studies are grouped 
 * [Creating synthetic energy meter data using conditional diffusion and building metadata](#paper-metadata) (2024) [[link]][metadata] [[code]][metadata-code]
 * [Performance comparison on improved data-driven building energy prediction under data shortage scenarios in four perspectives: Data generation, incremental learning, transfer learning, and physics-informed](#paper-shortage) (2024) [[link]][shortage]
 * [Flow matching for synthetic data generation of residential building load and flexible devices](#paper-building-fm) (2026) [[link]][building-fm]
-
-### Commercial and Industrial Loads
-
 * [Generating Contextual Load Profiles Using a Conditional Variational Autoencoder](#paper-cvae) (2022) [[link]][cvae] [[pdf]][cvae-pdf]
 * [SmartMeterFM: Unifying Smart Meter Data Generative Tasks Using Flow Matching Models](#paper-smartmeterfm) (2026) [[link]][smartmeterfm] [[pdf]][smartmeterfm-pdf] [[code]][smartmeterfm-code]
 
