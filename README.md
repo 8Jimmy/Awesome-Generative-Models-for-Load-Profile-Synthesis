@@ -2,7 +2,7 @@
 
 Privacy concerns and the limited availability of historical observations under extreme conditions contribute to data scarcity in power systems. Generative models can help address this data scarcity by learning patterns in measured demand and sampling new load profiles.
 
-We organize key papers on generative models for load profile synthesis from two perspectives: applications and load types. We acknowledge that some relevant studies may have been overlooked and welcome suggestions for additions.
+We organize key papers on generative models for load profile synthesis by application, load type, and model family. We acknowledge that some relevant studies may have been overlooked and welcome suggestions for additions.
 
 ## Contents
 
@@ -16,12 +16,18 @@ We organize key papers on generative models for load profile synthesis from two 
 * **[Load-Oriented](#load-oriented)**
     * [Residential Loads](#residential-loads)
     * [Appliance and Equipment Loads](#appliance-and-equipment-loads)
-    * [Building and Site Loads](#building-and-site-loads)
-    * [Commercial and Industrial Loads](#commercial-and-industrial-loads)
-    * [Electric Vehicle Charging](#electric-vehicle-charging)
-    * [Distribution Networks and Substations](#distribution-networks-and-substations)
-    * [Regional and System Loads](#regional-and-system-loads)
+    * [Building Loads](#building-loads)
+    * [Electric Vehicle Charging Loads](#electric-vehicle-charging-loads)
+    * [Distribution Networks and Regional Loads](#distribution-networks-and-regional-loads)
     * [Net Loads](#net-loads)
+* **[Model-Oriented](#model-oriented)**
+    * [Statistical Models](#statistical-models)
+    * [Variational Autoencoders (VAEs)](#variational-autoencoders-vaes)
+    * [Generative Adversarial Networks (GANs)](#generative-adversarial-networks-gans)
+    * [Diffusion Models](#diffusion-models)
+    * [Vector-Quantized Variational Autoencoders (VQ-VAEs)](#vector-quantized-variational-autoencoders-vq-vaes)
+    * [Flow Matching](#flow-matching)
+    * [Hybrid Models](#hybrid-models)
 * **[Reviews](#reviews)**
 
 ## Application-Oriented
@@ -197,6 +203,62 @@ We organize key papers on generative models for load profile synthesis from two 
 
 * [SmartMeterFM: Unifying Smart Meter Data Generative Tasks Using Flow Matching Models](#paper-smartmeterfm) (2026) [[link]][smartmeterfm] [[pdf]][smartmeterfm-pdf] [[code]][smartmeterfm-code]
 * [Generating Synthetic Net Load Data for Residential Customers With Physics-Informed Diffusion Models](#paper-netload) (2026) [[link]][netload]
+
+## Model-Oriented
+
+### Statistical Models
+
+* [Conditional Multivariate Elliptical Copulas to Model Residential Load Profiles From Smart Meter Data](#paper-copulas) (2021) [[link]][copulas] [[pdf]][copulas-pdf]
+* [Comparative assessment of generative models for transformer- and consumer-level load profiles generation](#paper-xia) (2024) [[link]][xia] [[code]][xia-code]
+
+### Variational Autoencoders (VAEs)
+
+* [Generating Contextual Load Profiles Using a Conditional Variational Autoencoder](#paper-cvae) (2022) [[link]][cvae] [[pdf]][cvae-pdf]
+* [Boost short-term load forecasts with synthetic data from transferred latent space information](#paper-lsfe) (2022) [[link]][lsfe] [[pdf]][lsfe-pdf]
+* [Performance comparison on improved data-driven building energy prediction under data shortage scenarios in four perspectives: Data generation, incremental learning, transfer learning, and physics-informed](#paper-shortage) (2024) [[link]][shortage]
+* [Comparative assessment of generative models for transformer- and consumer-level load profiles generation](#paper-xia) (2024) [[link]][xia] [[code]][xia-code]
+* [Faraday: Synthetic Smart Meter Generator for the Smart Grid](#paper-faraday) (2024) [[link]][faraday] [[pdf]][faraday-pdf] [[code]][faraday-code]
+* [Defining 'Good': Evaluation Framework for Synthetic Smart Meter Data](#paper-evaluation) (2024) [[link]][evaluation] [[pdf]][evaluation-pdf]
+* [Label-free conditional synthesis of load and renewable generation profiles via unsupervised latent disentanglement](#paper-labelfree) (2026) [[link]][labelfree]
+
+### Generative Adversarial Networks (GANs)
+
+* [Generating realistic building electrical load profiles through the Generative Adversarial Network (GAN)](#paper-building-gan) (2020) [[link]][building-gan]
+* [EVGen: Adversarial Networks for Learning Electric Vehicle Charging Loads and Hidden Representations](#paper-evgen) (2021) [[link]][evgen] [[pdf]][evgen-pdf]
+* [TraceGAN: Synthesizing Appliance Power Signatures Using Generative Adversarial Networks](#paper-tracegan) (2021) [[link]][tracegan] [[pdf]][tracegan-pdf] [[code]][tracegan-code]
+* [DPWGAN: High-Quality Load Profiles Synthesis With Differential Privacy Guarantees](#paper-dpwgan) (2023) [[link]][dpwgan]
+* [MultiLoad-GAN: A GAN-Based Synthetic Load Group Generation Method Considering Spatial-Temporal Correlations](#paper-multiload) (2024) [[link]][multiload] [[pdf]][multiload-pdf] [[code]][multiload-code]
+* [Synthetic Data Generation for Residential Load Patterns via Recurrent GAN and Ensemble Method](#paper-rgan) (2024) [[link]][rgan] [[pdf]][rgan-pdf]
+* [Comparative assessment of generative models for transformer- and consumer-level load profiles generation](#paper-xia) (2024) [[link]][xia] [[code]][xia-code]
+* [Conditional-TimeGAN for Realistic and High-Quality Appliance Trajectories Generation and Data Augmentation in Nonintrusive Load Monitoring](#paper-ctimegan) (2024) [[link]][ctimegan]
+* [Capturing multiscale temporal dynamics in synthetic residential load profiles through Generative Adversarial Networks (GANs)](#paper-multiscale) (2024) [[link]][multiscale]
+* [Data Center Developments for Flexible Generation Dispatch, Advanced Infrastructure, and Ultra-Fast Digital Twins](#paper-twin) (2025) [[link]][twin] [[pdf]][twin-pdf]
+
+### Diffusion Models
+
+* [Creating synthetic energy meter data using conditional diffusion and building metadata](#paper-metadata) (2024) [[link]][metadata] [[code]][metadata-code]
+* [Customized Load Profiles Synthesis for Electricity Customers Based on Conditional Diffusion Models](#paper-custom) (2024) [[link]][custom] [[pdf]][custom-pdf]
+* [DiffCharge: Generating EV Charging Scenarios via a Denoising Diffusion Model](#paper-diffcharge) (2024) [[link]][diffcharge] [[pdf]][diffcharge-pdf] [[code]][diffcharge-code]
+* [SocioDiff: A Socio-Aware Diffusion Model for Residential Electricity Consumption Data Generation](#paper-sociodiff) (2025) [[link]][sociodiff] [[code]][sociodiff-code]
+* [EnergyDiff: Universal Time-Series Energy Data Generation Using Diffusion Models](#paper-energydiff) (2025) [[link]][energydiff] [[pdf]][energydiff-pdf] [[code]][energydiff-code]
+* [A diffusion model-based framework to enhance the robustness of non-intrusive load disaggregation](#paper-robust-nilm) (2025) [[link]][robust-nilm]
+* [Electricity load forecasting under extreme heat and cold waves](#paper-esdf) (2026) [[link]][esdf] [[pdf]][esdf-pdf] [[code]][esdf-code]
+* [Temporally-Conditioned Diffusion Transformer for appliance-level load synthesis in Non-Intrusive Load Monitoring](#paper-tcdit) (2026) [[link]][tcdit]
+* [Coherent load profile synthesis with conditional diffusion for LV distribution network scenario generation](#paper-coherent) (2026) [[link]][coherent] [[pdf]][coherent-pdf] [[code]][coherent-code]
+* [Generating Synthetic Net Load Data for Residential Customers With Physics-Informed Diffusion Models](#paper-netload) (2026) [[link]][netload]
+
+### Vector-Quantized Variational Autoencoders (VQ-VAEs)
+
+* [State-Transition-Constrained Generative Model for NILM Dataset Generation](#paper-stcvqvae) (2026) [[link]][stcvqvae]
+
+### Flow Matching
+
+* [Flow matching for synthetic data generation of residential building load and flexible devices](#paper-building-fm) (2026) [[link]][building-fm]
+* [SmartMeterFM: Unifying Smart Meter Data Generative Tasks Using Flow Matching Models](#paper-smartmeterfm) (2026) [[link]][smartmeterfm] [[pdf]][smartmeterfm-pdf] [[code]][smartmeterfm-code]
+
+### Hybrid Models
+
+* [Smart Home Energy Management: VAE-GAN Synthetic Dataset Generator and Q-Learning](#paper-vaegan) (2024) [[link]][vaegan]
 
 ## Reviews
 
